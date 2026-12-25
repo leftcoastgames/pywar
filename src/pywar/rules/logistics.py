@@ -1,4 +1,4 @@
-"""logistics
+"""logistics.
 The logistics contract: sources, capacities, demand, and allocation.
 Trace, tonnage, and hybrid implementations bind behind one protocol.
 """

@@ -1,5 +1,6 @@
-"""cna
+"""cna.
 The Campaign for North Africa, 1940-43 — the logistics stress test.
+Consumes: __future__, pathlib, pywar.games.
 """
 from __future__ import annotations
 

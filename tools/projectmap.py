@@ -1,6 +1,6 @@
-"""projectmap
+"""projectmap.
 Generates docs/PROJECT_MAP.md from the package's docstrings.
-Mirrors the fleet's Python map generator; --check audits drift.
+Consumes: __future__, ast, sys, pathlib.
 """
 from __future__ import annotations
 

@@ -1,4 +1,6 @@
 """tests for the hex grid and off-board locations.
+Produces: the assertions pinning Hex geometry, coordinates, and off-map behavior.
+Consumes: __future__, pywar.kernel.space.
 """
 from __future__ import annotations
 

@@ -1,4 +1,6 @@
 """tests for the logistics implementations.
+Produces: the regression assertions over pywar.rules.logistics.
+Consumes: __future__, pywar.rules.logistics.
 """
 from __future__ import annotations
 

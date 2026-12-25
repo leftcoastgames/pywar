@@ -1,5 +1,6 @@
-"""air
+"""air.
 The air contract: missions, range, basing, and maintenance.
+Consumes: __future__, typing.
 """
 from __future__ import annotations
 

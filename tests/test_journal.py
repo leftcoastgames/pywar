@@ -1,4 +1,6 @@
 """tests for the append-only journal.
+Produces: the regression assertions over pywar.kernel.journal.
+Consumes: __future__, pywar.kernel.journal.
 """
 from __future__ import annotations
 

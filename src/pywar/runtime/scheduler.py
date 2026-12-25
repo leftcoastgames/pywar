@@ -1,5 +1,6 @@
-"""scheduler
+"""scheduler.
 The runner that advances a phase graph until a decision point suspends it.
+Consumes: __future__, pywar.kernel.journal, pywar.runtime.phases.
 """
 from __future__ import annotations
 

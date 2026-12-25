@@ -1,5 +1,6 @@
-"""permissions
+"""permissions.
 Principals, staff roles, and the scopes that decide who may act and see what.
+Consumes: __future__, dataclasses, enum.
 """
 from __future__ import annotations
 

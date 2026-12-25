@@ -1,5 +1,6 @@
-"""wite
+"""wite.
 War in the East, 1941-45 — the Eastern Front pack.
+Consumes: __future__, pathlib, pywar.games.
 """
 from __future__ import annotations
 

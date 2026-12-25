@@ -1,4 +1,4 @@
-"""games
+"""games.
 The game packs: identity, data location, and rule bindings.
 A pack is data plus configuration — never a second engine.
 """

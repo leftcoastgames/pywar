@@ -1,4 +1,6 @@
 """tests for the agent contract and its scripted implementation.
+Produces: the regression assertions over pywar.agents.scripted.
+Consumes: __future__, pywar.agents.scripted, pywar.api.actions, pywar.api.observations.
 """
 from __future__ import annotations
 

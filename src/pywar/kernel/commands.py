@@ -1,4 +1,4 @@
-"""commands
+"""commands.
 Every state change is a typed command: validated, journaled, replayable.
 Agents submit the same commands as players; there is no backdoor.
 """

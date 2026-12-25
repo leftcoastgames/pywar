@@ -1,5 +1,6 @@
-"""wie
+"""wie.
 War in Europe, 1939-45 — the combined European theater.
+Consumes: __future__, pathlib, pywar.games.
 """
 from __future__ import annotations
 

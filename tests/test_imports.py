@@ -1,4 +1,6 @@
 """tests that every package in the skeleton imports cleanly.
+Produces: the regression assertions over the package.
+Consumes: __future__, importlib, pytest.
 """
 from __future__ import annotations
 

@@ -1,5 +1,6 @@
-"""victory
+"""victory.
 The victory contract: objectives, scoring, and sudden death.
+Consumes: __future__, typing.
 """
 from __future__ import annotations
 

@@ -1,4 +1,6 @@
 """tests for the shared resource pools.
+Produces: the regression assertions over pywar.campaign.pools.
+Consumes: __future__, pywar.campaign.pools.
 """
 from __future__ import annotations
 

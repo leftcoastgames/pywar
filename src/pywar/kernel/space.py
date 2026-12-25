@@ -1,4 +1,4 @@
-"""space
+"""space.
 The hex grid and its off-board boxes.
 Locations are one type so a theater transfer is ordinary movement.
 """

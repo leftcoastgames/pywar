@@ -1,4 +1,4 @@
-"""journal
+"""journal.
 The append-only record of every decision, die, and rule outcome.
 A seed plus a command log reproduces a game exactly.
 """

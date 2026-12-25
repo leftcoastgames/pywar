@@ -1,4 +1,4 @@
-"""entities
+"""entities.
 The counter-level model: units, their stat blocks, and their formation.
 Stat blocks are schema'd per game pack, not fixed fields.
 """
