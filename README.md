@@ -10,7 +10,7 @@ A Python engine for SPI's monster wargames — North Africa, War in Europe, War 
 Entry: the [design docs](docs/reference/architecture.md) — start with the
 architecture, then the rule ledger.
 
-Status: production · skeleton (pre-alpha, nothing playable yet)
+Status: experimental · skeleton (pre-alpha, nothing playable yet)
 
 ## Check
 
