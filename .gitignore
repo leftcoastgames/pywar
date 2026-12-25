@@ -1,0 +1,34 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Machine-generated junk (any stack)
+__pycache__/
+*.pyc
+
+# Run artifacts and logs (regenerable — never tracked)
+nohup.out
+*.log
+.coverage
+.coverage.*
+coverage.xml
+
+# Secrets never enter the repo (universal secret law)
+.env
+deploy.local.json
+
+# Python stack section
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/

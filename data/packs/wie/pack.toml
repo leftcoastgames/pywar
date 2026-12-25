@@ -1,0 +1,24 @@
+# War in Europe — pack manifest (skeleton).
+# The combined European theater: War in the West + War in the East.
+
+[pack]
+slug = "wie"
+title = "War in Europe, 1939-45"
+edition = "SPI 1976"
+status = "skeleton"
+turn_length = "one week"
+rules = "standard rules 1-18, west 19-43, east 44-66, combined 67-77"
+
+[sources]
+# Reference library only — see docs/reference/rules-source-manifest.md.
+rules = [
+  "https://www.spigames.net/rules_downloads.htm",
+]
+
+[modules]
+movement = "hex"
+combat = "crt"
+logistics = "trace"
+air = "air-wing"
+naval = "convoy"
+economy = "production"

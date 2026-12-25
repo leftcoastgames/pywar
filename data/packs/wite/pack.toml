@@ -1,0 +1,23 @@
+# War in the East — pack manifest (skeleton).
+# The Eastern Front, 1941-45; second edition is the WIE-compatible lineage.
+
+[pack]
+slug = "wite"
+title = "War in the East, 1941-45"
+edition = "SPI 1976 (2nd edition)"
+status = "skeleton"
+turn_length = "one week"
+rules = "standard rules 1-18, east exclusive 44-66"
+
+[sources]
+# Reference library only — see docs/reference/rules-source-manifest.md.
+rules = [
+  "https://www.spigames.net/rules_downloads.htm",
+]
+
+[modules]
+movement = "hex"
+combat = "crt"
+logistics = "trace"
+air = "air-wing"
+economy = "production"

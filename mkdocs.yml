@@ -1,0 +1,23 @@
+# The docs-site law (#44): MkDocs builds plain markdown — the memory
+# bank IS the site. Keep nav shallow; docs/PROJECT_MAP.md renders like
+# any page. docs/index.md is the landing page.
+site_name: pywar
+site_description: A Python engine for SPI's monster wargames, linked into one WW2 simulation.
+theme:
+  name: readthedocs
+docs_dir: docs
+nav:
+  - Home: index.md
+  - Instructions: instructions.md
+  - Architecture: reference/architecture.md
+  - Rule ledger: reference/rule-ledger.md
+  - Sources: reference/rules-source-manifest.md
+  - Clean room: reference/clean-room-policy.md
+  - Symbology: reference/symbology-research.md
+  - Theater linkage: reference/theater-linkage.md
+  - Agent protocol: reference/agent-protocol.md
+  - Glossary: reference/glossary.md
+  - Roadmap: ROADMAP.md
+  - Decisions: decisions.md
+  - Dev log: dev_log.md
+  - Project map: PROJECT_MAP.md
