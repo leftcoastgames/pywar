@@ -1,5 +1,6 @@
 # pywar
 
+[![PyPI Version](https://img.shields.io/pypi/v/pywar?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/pywar/)
 [![Documentation Status](https://readthedocs.org/projects/pywar/badge/?version=latest)](https://pywar.readthedocs.io/en/latest/)
 
 A Python engine for SPI's monster wargames — North Africa, War in Europe,

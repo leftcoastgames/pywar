@@ -29,3 +29,19 @@ Append-only. Dated entries: what changed and why — evidence, not law.
   site is imported on Read the Docs (slug `pywar`).
 - `pyproject.toml` moved to the PEP 639 license form (`license` +
   `license-files`, no license classifier) so the release build is clean.
+
+## 2026-12-25 — v0.0.1 shipped to PyPI
+
+- First release: `v0.0.1` cut on `main` with `release.sh`, published by
+  `release.yml` via trusted publishing — project created at
+  <https://pypi.org/project/pywar/> on this publish.
+- The first cut failed at PyPI's upload validation: `Topic ::
+  Scientific/Engineering :: Simulation` is not a trove classifier (twine
+  check does not validate classifiers, so the local dry-run missed it).
+  The trusted publisher authenticated fine — the 400 was pure metadata.
+  Nothing published, so the tag and release were deleted and `v0.0.1`
+  re-cut on the one-line fix (PR #4); validated every classifier against
+  the `trove-classifiers` package.
+- Post-publish checks: `release.sh verify v0.0.1` (tag–manifest agree),
+  both distributions on files.pythonhosted.org, GitHub Release assets
+  attached, and a fresh-venv `pip install pywar` imports the kernel spine.
