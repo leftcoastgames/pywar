@@ -1,6 +1,6 @@
 # instructions.md — Agent Rules for pywar
 
-class: production library
+class: experimental library
 
 gates: tests on, map on, comments on, a11y stub(#1), credits on
 

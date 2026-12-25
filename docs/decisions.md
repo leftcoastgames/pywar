@@ -13,3 +13,4 @@ Rulings with dates and the why. Append-only; supersessions noted inline.
 | 2026-12-25 | Per-nation period symbology as presentation packs | the counter is the most visible fidelity surface; military symbols only, never political emblems |
 | 2026-12-25 | GPL-3.0-or-later for code, CC-BY-SA-4.0 for docs/assets | fleet law (LAYOUT.md); the games' own IP is claimed nowhere |
 | 2026-12-25 | The founding content lands through the PR flow | GitHub's README bootstrap is the only direct commit on `main`; protection from the first push (§9) |
+| 2026-12-25 | The category reads experimental, not production | the owner's ruling: pre-alpha skeleton, nothing playable — production awaits the first playable pack |
