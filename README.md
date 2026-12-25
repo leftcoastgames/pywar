@@ -1,10 +1,11 @@
 # pywar
 
+A Python engine for SPI's monster wargames — North Africa, War in Europe, War in the East — as one WW2 simulation.
+
+**Install:** `pip install pywar` — the current release rides [PyPI](https://pypi.org/project/pywar/).
+
 [![PyPI Version](https://img.shields.io/pypi/v/pywar?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/pywar/)
 [![Documentation Status](https://readthedocs.org/projects/pywar/badge/?version=latest)](https://pywar.readthedocs.io/en/latest/)
-
-A Python engine for SPI's monster wargames — North Africa, War in Europe,
-War in the East — as one WW2 simulation.
 
 Entry: the [design docs](docs/reference/architecture.md) — start with the
 architecture, then the rule ledger.
