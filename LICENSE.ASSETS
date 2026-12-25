@@ -1,0 +1,27 @@
+# License — assets and documentation
+
+## Self-made assets and prose
+
+Original artwork, symbology redraws, maps, and documentation in this
+repository are licensed under **CC-BY-SA-4.0**:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+## Third-party assets
+
+None shipped. This repository redistributes no scans, counter art, maps,
+or rulebook text from any game publisher. Historical tactical symbols are
+redrawn from public-domain military manuals as original vector paths.
+
+| Asset | Source | License | Notes |
+|:---|:---|:---|:---|
+| — | — | — | none yet |
+
+## The games themselves
+
+*The Campaign for North Africa*, *War in Europe*, *War in the East*, and
+*War in the West* are designs of their original authors and publishers.
+pywar is an unofficial, non-commercial clean-room reimplementation of
+their mechanics; it claims no rights in their rulebook prose, charts,
+artwork, or trademarks.

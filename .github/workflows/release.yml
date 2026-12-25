@@ -1,0 +1,42 @@
+name: Release
+
+# Tag v* -> test, build, GitHub Release, PyPI (trusted publishing —
+# configured on PyPI for this repo under the leftcoastgames account).
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    name: gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest tests/ -p no:cacheprovider
+
+  publish:
+    name: GitHub Release + PyPI
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install build
+      - run: python -m build
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: dist/*
+      - uses: pypa/gh-action-pypi-publish@release/v1

@@ -1,0 +1,24 @@
+# The universal .clineignore base — repos extend it for their stack.
+# (The agent reads this at session start; anything here is noise, not signal.)
+
+# Git internals — inspect history with git commands instead
+.git/
+
+# Installed dependencies — never useful as context
+node_modules/
+.venv/
+
+# Engine cache / generated artifacts
+.godot/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Build output — the sources are the context
+dist/
+build/
+*.egg-info/
+
+# The reference library lives outside the repo (clean-room policy)
+.reference/

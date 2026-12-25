@@ -1,0 +1,26 @@
+# Campaign for North Africa — pack manifest (skeleton).
+# Data lives here; rules live in pywar.rules bindings, never in a second engine.
+
+[pack]
+slug = "cna"
+title = "The Desert War, 1940-43"
+edition = "SPI 1978"
+status = "skeleton"
+turn_length = "one week"
+rules = "land game, air and logistics game, scenarios"
+
+[sources]
+# Reference library only — see docs/reference/rules-source-manifest.md.
+# Nothing from these links enters the repository.
+rules = [
+  "https://www.spigames.net/rules_downloads.htm",
+  "https://archive.org/details/campaign-for-north-africa",
+]
+
+[modules]
+# Which rule systems this pack binds (see docs/reference/architecture.md).
+movement = "hex"
+combat = "crt"
+logistics = "tonnage"
+air = "squadron"
+naval = "convoy"

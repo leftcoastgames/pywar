@@ -1,0 +1,42 @@
+name: CI
+
+# One gate: the repo names it in docs/instructions.md (tools/check.sh).
+# This workflow runs the same steps, then the fleet's reusable gates.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    name: check (ruff, mypy, pytest, map)
+    runs-on: [self-hosted, linux, x64]
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]" ruff mypy
+      - name: Lint
+        run: ruff check .
+      - name: Types
+        run: python -m mypy src/
+      - name: Tests
+        run: python -m pytest tests/ -p no:cacheprovider
+      - name: Map
+        run: python tools/projectmap.py --check
+
+  secrets:
+    uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
+
+  standards:
+    uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main
+
+  flow:
+    uses: leftcoastgames/standards/.github/workflows/flow-check.yml@main
