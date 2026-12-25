@@ -1,5 +1,6 @@
-"""base
+"""base.
 The agent contract: an agent acts exactly as a player does.
+Consumes: __future__, typing, pywar.api.actions, pywar.api.observations.
 """
 from __future__ import annotations
 

@@ -1,5 +1,6 @@
-"""observations
+"""observations.
 The role-scoped, fog-filtered view a player or agent receives.
+Consumes: __future__, collections.abc, dataclasses.
 """
 from __future__ import annotations
 

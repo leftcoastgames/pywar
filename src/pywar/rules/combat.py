@@ -1,5 +1,6 @@
-"""combat
+"""combat.
 The combat contract: odds, dice, results, and losses.
+Consumes: __future__, dataclasses, typing, pywar.kernel.rng.
 """
 from __future__ import annotations
 

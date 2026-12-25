@@ -1,5 +1,6 @@
-"""pack
+"""pack.
 A nation's symbol pack: its glyphs, frames, palette, and counter layout.
+Consumes: __future__, dataclasses.
 """
 from __future__ import annotations
 

@@ -1,4 +1,6 @@
 """tests for the week-indexed clock.
+Produces: the regression assertions over pywar.kernel.clock.
+Consumes: __future__, datetime, pywar.kernel.clock.
 """
 from __future__ import annotations
 

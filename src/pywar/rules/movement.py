@@ -1,5 +1,6 @@
-"""movement
+"""movement.
 The movement contract: allowances, terrain costs, legal destinations.
+Consumes: __future__, typing, pywar.kernel.space.
 """
 from __future__ import annotations
 

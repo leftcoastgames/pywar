@@ -1,5 +1,6 @@
-"""actions
+"""actions.
 The action protocol: the typed orders players and agents submit.
+Consumes: __future__, collections.abc, dataclasses.
 """
 from __future__ import annotations
 

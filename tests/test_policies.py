@@ -1,4 +1,6 @@
 """tests for the overlap policies.
+Produces: the regression assertions over pywar.campaign.policies.
+Consumes: __future__, pywar.campaign.policies.
 """
 from __future__ import annotations
 

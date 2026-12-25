@@ -1,5 +1,6 @@
-"""policies
+"""policies.
 The pluggable rules that resolve competing claims on a shared pool.
+Consumes: __future__, collections.abc, dataclasses, typing.
 """
 from __future__ import annotations
 

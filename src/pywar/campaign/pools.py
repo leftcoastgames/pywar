@@ -1,5 +1,6 @@
-"""pools
+"""pools.
 The shared strategic resources theaters compete for.
+Consumes: __future__, dataclasses.
 """
 from __future__ import annotations
 

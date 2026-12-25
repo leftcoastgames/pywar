@@ -1,5 +1,6 @@
-"""weather
+"""weather.
 The weather contract: seasons, storms, mud, and their effects.
+Consumes: __future__, enum, typing.
 """
 from __future__ import annotations
 

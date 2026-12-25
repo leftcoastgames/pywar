@@ -1,4 +1,6 @@
 """tests for the phase-graph scheduler.
+Produces: the regression assertions over pywar.kernel.journal.
+Consumes: pywar.kernel.journal, pywar.runtime.phases.
 """
 from __future__ import annotations
 

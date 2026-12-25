@@ -1,5 +1,6 @@
-"""transfers
+"""transfers.
 Orders that move assets between theaters through off-board boxes.
+Consumes: __future__, dataclasses.
 """
 from __future__ import annotations
 

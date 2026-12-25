@@ -1,5 +1,6 @@
-"""llm
+"""llm.
 The LLM agent adapter — the model call lives outside the engine core.
+Consumes: __future__, typing, pywar.api.actions, pywar.api.observations.
 """
 from __future__ import annotations
 

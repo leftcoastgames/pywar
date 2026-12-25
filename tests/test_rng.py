@@ -1,4 +1,6 @@
 """tests for the seeded random stream.
+Produces: the regression assertions over pywar.kernel.rng.
+Consumes: __future__, pywar.kernel.rng.
 """
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""phases
+"""phases.
 The declarative sequence of play and its decision windows.
 The sequence is data, never code.
 """

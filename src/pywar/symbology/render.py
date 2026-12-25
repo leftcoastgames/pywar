@@ -1,5 +1,6 @@
-"""render
+"""render.
 The SVG composer: semantics in, counters and map markers out.
+Consumes: __future__, pywar.symbology.pack.
 """
 from __future__ import annotations
 

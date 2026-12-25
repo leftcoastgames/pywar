@@ -1,5 +1,6 @@
-"""economy
+"""economy.
 The production contract: resources, replacement pools, and allocation.
+Consumes: __future__, typing.
 """
 from __future__ import annotations
 

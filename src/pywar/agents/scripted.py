@@ -1,5 +1,6 @@
-"""scripted
+"""scripted.
 A deterministic agent that replays a fixed choice sequence.
+Consumes: __future__, collections, pywar.api.actions, pywar.api.observations.
 """
 from __future__ import annotations
 

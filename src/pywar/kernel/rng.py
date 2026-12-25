@@ -1,5 +1,6 @@
-"""rng
+"""rng.
 Deterministic, seedable randomness with named streams.
+Consumes: __future__, random.
 """
 from __future__ import annotations
 

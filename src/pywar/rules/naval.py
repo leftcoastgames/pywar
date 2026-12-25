@@ -1,5 +1,6 @@
-"""naval
+"""naval.
 The naval contract: convoys, escorts, interception, and port capacity.
+Consumes: __future__, typing.
 """
 from __future__ import annotations
 

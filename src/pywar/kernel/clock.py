@@ -1,4 +1,4 @@
-"""clock
+"""clock.
 The master calendar and the week-indexed phase clock.
 Every theater schedules against the same tick.
 """
