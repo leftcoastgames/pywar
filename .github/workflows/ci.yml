@@ -7,11 +7,12 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   check:
     name: check (ruff, mypy, pytest, map)
-    runs-on: ${{ github.event_name == 'pull_request' && 'ubuntu-latest' || 'self-hosted' }}
+    runs-on: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
@@ -35,13 +36,13 @@ jobs:
   secrets:
     uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
     with:
-      runner: ${{ github.event_name == 'push' && 'self-hosted' || 'ubuntu-latest' }}
+      runner: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
 
 
   standards:
     uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main
     with:
-      runner: ${{ github.event_name == 'push' && 'self-hosted' || 'ubuntu-latest' }}
+      runner: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
 
 
   flow:
