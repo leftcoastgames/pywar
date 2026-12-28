@@ -45,10 +45,12 @@ game is a pack of data plus rule bindings over one shared kernel.
 ## Credits
 
 Third-party assets keep their own license (documented in LICENSE.ASSETS).
-The games this engine re-implements are the designs of their original
-authors and publishers; pywar is an unofficial, non-commercial
-clean-room reimplementation and claims no rights in their rulebook
-prose, charts, or artwork.
+
+AI tooling: [GLM](https://z.ai) by z-ai: code and tooling assistance throughout.
+
+Special thanks to Simulations Publications, Inc. (SPI): the monster
+wargames (North Africa, War in Europe, War in the East) whose mechanics
+pywar re-implements as a clean-room engine.
 
 ## Licenses
 
