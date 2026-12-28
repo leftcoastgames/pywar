@@ -2,7 +2,7 @@
 
 class: experimental library
 
-gates: tests on, map on, comments on, a11y stub(#1), credits on
+gates: tests on, map on, comments on, a11y on, credits on
 
 The universal law lives in `AGENTS.md` (the shared standards file this repo
 symlinks): boot order, comment law, the gate, the deploy ritual, secret law,
@@ -30,8 +30,8 @@ memory duty, working agreements. This file adds pywar's specifics.
 ./tools/check.sh
 ```
 
-That is pytest, ruff, mypy, and the project-map check — the same steps CI
-runs on 3.12 and 3.13.
+That is pytest, ruff, mypy, the project-map check, and the markdown a11y
+rules (`tools/markdown_lint.py`); CI runs the same steps on 3.12 and 3.13.
 
 ## Repo-specific laws
 
@@ -44,5 +44,7 @@ runs on 3.12 and 3.13.
   the packs. A rule system is a protocol with swappable implementations.
 - **The reference library is private.** It lives in `.reference/`
   (git-ignored), never in the repository, and is never redistributed.
-- **Gates.** `a11y` rides `stub(#1)` until the web surface exists; the stub
-  cites the open hand-roll issue and standards-check fails a closed one.
+- **Gates.** `a11y` is on: the markdown a11y rules (`tools/markdown_lint.py`:
+  alt text, heading order, links) audit the docs until the web surface
+  exists; axe (the fleet pattern for the TS stack) replaces them when the
+  web milestone lands.

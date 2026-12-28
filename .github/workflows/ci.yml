@@ -19,6 +19,7 @@ jobs:
         python-version: ["3.12", "3.13"]
     steps:
       - uses: actions/checkout@v7
+      - uses: leftcoastgames/standards/.github/actions/sibling-tools@main
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
@@ -32,6 +33,8 @@ jobs:
         run: python -m pytest tests/ -p no:cacheprovider
       - name: Map
         run: python tools/projectmap.py --check
+      - name: A11y (the markdown rules)
+        run: python tools/markdown_lint.py
 
   secrets:
     uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
