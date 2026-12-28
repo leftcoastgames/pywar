@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# check.sh — the repo's one gate: tests, lint, types, and the map.
+# check.sh — the repo's one gate: tests, lint, types, the map, and a11y docs.
 # CI runs these same steps; nothing lands until they are green.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -12,3 +12,4 @@ python -m pytest tests/ -p no:cacheprovider
 ruff check .
 python -m mypy src/
 python tools/projectmap.py --check
+python tools/markdown_lint.py
