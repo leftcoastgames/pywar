@@ -32,3 +32,6 @@ htmlcov/
 dist/
 build/
 *.egg-info/
+
+# The private rules reference library never enters the repository (instructions.md)
+.reference/
