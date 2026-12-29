@@ -14,6 +14,7 @@ class Role(Enum):
     NATIONAL_COMMAND = "national-command"
     THEATER_CINC = "theater-cinc"
     LOGISTICS = "logistics"
+    REAR_AREA = "rear-area"
     AIR = "air"
     NAVAL = "naval"
     FRONT_LINE = "front-line"
