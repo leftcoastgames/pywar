@@ -33,6 +33,8 @@ jobs:
         run: python -m pytest tests/ -p no:cacheprovider
       - name: Map
         run: python tools/projectmap.py --check
+      - name: Ledger
+        run: python tools/cna_ledger.py --check
       - name: A11y (the markdown rules)
         run: python tools/markdown_lint.py
 
