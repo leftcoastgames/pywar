@@ -19,6 +19,12 @@ class Rng:
         """Return one die roll from the stream."""
         return self._random.randint(1, sides)
 
+    def sequential_roll(self) -> int:
+        """Roll two dice read as tens and ones, the larger die first (11 to 66)."""
+        first = self.roll()
+        second = self.roll()
+        return max(first, second) * 10 + min(first, second)
+
     def seed(self) -> int:
         """Return the seed the stream started from."""
         return self._seed

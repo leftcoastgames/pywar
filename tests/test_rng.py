@@ -17,3 +17,21 @@ def test_same_seed_same_rolls() -> None:
 def test_seed_is_reported() -> None:
     """The stream reports the seed it started from."""
     assert Rng(seed=7).seed() == 7
+
+
+def test_sequential_roll_reads_two_dice_as_digits() -> None:
+    """A sequential roll lands in 11 to 66 with the larger die as the tens digit."""
+    rng = Rng(seed=1940)
+    for _ in range(200):
+        result = rng.sequential_roll()
+        tens, ones = divmod(result, 10)
+        assert 1 <= ones <= 6
+        assert 1 <= tens <= 6
+        assert tens >= ones
+
+
+def test_sequential_roll_is_reproducible() -> None:
+    """The same seed yields the same sequential rolls in the same order."""
+    left = Rng(seed=3).sequential_roll()
+    right = Rng(seed=3).sequential_roll()
+    assert left == right
