@@ -81,8 +81,413 @@ The game packs: identity, data location, and rule bindings.
 
 ## pywar.games.cna
 
-The Campaign for North Africa, 1940-43 — the logistics stress test.
+The Campaign for North Africa, 1940-43: the pack and its section catalog.
 
+
+## pywar.games.cna.air
+
+The CNA air sections: one module per Major Section, one function per Case.
+
+
+## pywar.games.cna.air.s33_air_sequence_of_play
+
+CNA section 33.0: How the air game inserts into the game-turn.
+
+
+## pywar.games.cna.air.s34_aircraft
+
+CNA section 34.0: Aircraft capabilities by type, counters, reinforcements.
+
+
+## pywar.games.cna.air.s35_squadron_ground_support_units
+
+CNA section 35.0: SGSU characteristics and squadron composition.
+
+
+## pywar.games.cna.air.s36_air_facilities
+
+CNA section 36.0: Airfields, strips, basins, alighting areas, off-map bases.
+
+
+## pywar.games.cna.air.s37_flight
+
+CNA section 37.0: The mechanics, restrictions, and ranges of flight.
+
+
+## pywar.games.cna.air.s38_aircraft_maintenance
+
+CNA section 38.0: Rearming, refueling, refitting, and arming.
+
+
+## pywar.games.cna.air.s39_missions
+
+CNA section 39.0: Mission kinds, combined missions, aborts, night missions.
+
+
+## pywar.games.cna.air.s40_fighter_combat
+
+CNA section 40.0: Pilots, CAP, scramble, strafing, flak suppression, night fighters.
+
+
+## pywar.games.cna.air.s41_bombing_missions
+
+CNA section 41.0: Land support, night bombing, bombardment, strategic raids, torpedoes.
+
+
+## pywar.games.cna.air.s42_non_combat_missions
+
+CNA section 42.0: Transfer, reconnaissance, transport, airdrop, convoy search.
+
+
+## pywar.games.cna.air.s43_axis_italian_aegean_air_bases
+
+CNA section 43.0: Mediterranean bomber base requirements and restrictions.
+
+
+## pywar.games.cna.air.s44_malta
+
+CNA section 44.0: Malta's bases, the raids on it, and its invasion.
+
+
+## pywar.games.cna.air.s45_air_to_air_combat
+
+CNA section 45.0: Fighter combat, screened planes, kills, recovery, extended range.
+
+
+## pywar.games.cna.air.s46_anti_aircraft
+
+CNA section 46.0: Flak units, restrictions, and the flak tables.
+
+
+## pywar.games.cna.air.s47_abstract_logistics
+
+CNA section 47.0: The simplified supply rules for the land plus air game.
+
+
+## pywar.games.cna.catalog
+
+The CNA section catalog: every Major Section's module, collected and checked.
+
+- `def _load_sections` — —
+- `def section` — Return the catalog entry for a Major Section number.
+- `def case` — Return the catalog entry for a case address such as "6.21".
+- `def total_cases` — Return how many cases the catalog lists across every section.
+
+## pywar.games.cna.common
+
+The CNA common sections: one module per Major Section, one function per Case.
+
+
+## pywar.games.cna.common.s01_introduction
+
+CNA section 1.0: Scope, scale, and the intended table.
+
+
+## pywar.games.cna.common.s02_how_to_play
+
+CNA section 2.0: Orientation: setup, the staff split, playing time.
+
+
+## pywar.games.cna.common.s03_glossary_and_unit_definitions
+
+CNA section 3.0: Terms, unit categories, headquarters, unit characteristics.
+
+
+## pywar.games.cna.common.s04_game_equipment
+
+CNA section 4.0: Maps, counters, charts, arrival system, log sheets.
+
+
+## pywar.games.cna.common.s05_sequence_of_play
+
+CNA section 5.0: the game-turn, its operations stages, and the land-only outline.
+
+- `class Phase` — One lettered phase of an operations stage and the staff role that acts in it.
+- `def turn_opening_stages` — Return the stages run once per game-turn, before any operations stage (5.2).
+- `def operations_stage_phases` — Return the phase letters of one operations stage, in outline order (5.2).
+- `def stage_label` — Return the graph label of one phase: the stage numeral, a dot, the phase letter.
+- `def _decisions` — —
+- `def land_game_graph` — Build the land-only sequence of play (5.2) as a phase graph over one game-turn.
+- `def phase_at` — Return the phase description behind an operations-stage label, else None.
+
+## pywar.games.cna.land
+
+The CNA land sections: one module per Major Section, one function per Case.
+
+
+## pywar.games.cna.land.s06_capability_points
+
+CNA section 6.0: Capability Point Allowance, Cohesion, and their costs.
+
+- `def effective_allowance` — Return a unit's usable allowance; a gun listed at zero has ten except to move (6.11).
+- `def overspend` — Return the capability points used beyond one stage's allowance (6.13, 6.14).
+- `def points_left` — Return the points a unit may still spend this stage before it disorganizes (6.14).
+- `def formation_allowance` — Return a parent formation's allowance: that of its slowest member (6.15).
+- `def motorized_allowance` — Return the allowance of infantry carried by trucks: the trucks' own (6.17).
+- `def disorganization_for_overspend` — Return the disorganization points earned for exceeding the allowance in a stage (6.21).
+- `def disorganization_for_losses` — Return the points for losses in one close assault: three at thirty percent or more (6.21).
+- `def apply_disorganization` — Return the cohesion level after disorganization points land, at once and uncapped (6.22).
+- `def apply_reorganization` — Return the cohesion level after reorganization points land, never above plus ten (6.23).
+- `def rest_reorganization` — Return the cohesion after resting a stage; rest never lifts a unit above zero (6.24).
+- `def victory_reorganization` — Return the points for a close assault that emptied the defender's hex by itself (6.24).
+- `def is_disorganized` — Return True at minus twenty-six or worse: no moving, attacking, or defending (6.26).
+- `def surrenders_on_contact` — Return True when a disorganized unit with an enemy combat unit adjacent gives up (6.26).
+- `class Combatant` — One unit taking part in a close assault, with the two measures of its size.
+- `def round_cohesion` — Round an average to a whole number under one of the shipped rounding readings (6.27).
+- `def assault_cohesion` — Return the cohesion an assault is fought at: its largest unit's, ties averaged (6.27).
+- `def formation_cohesion` — Return a parent formation's cohesion level: its largest member's, as in an assault (6.28).
+- `def _case` — Build a verified case row pointing at the test that proves it.
+
+## pywar.games.cna.land.s07_initiative
+
+CNA section 7.0: who chooses to act first in each operations stage.
+
+- `def initiative_total` — Return one side's initiative throw: its rating plus one die (7.14).
+- `def determine_initiative` — Return the side that wins the initiative for a game-turn, ties thrown again (7.14).
+- `def initiative_holder` — Return the initiative holder for a turn; a scenario may fix the first turn (7.15).
+- `def player_order` — Return (player A, player B): the holder picks per stage to go first or last (7.11, 7.16).
+- `def _case` — Build a verified case row pointing at the test that proves it.
+
+## pywar.games.cna.land.s08_land_movement
+
+CNA section 8.0: Continual movement, terrain, reaction, breaking off, rail, trucks.
+
+
+## pywar.games.cna.land.s09_stacking
+
+CNA section 9.0: Stacking points, unit equivalents, and the effects of crowding.
+
+
+## pywar.games.cna.land.s10_zones_of_control
+
+CNA section 10.0: Rigid active zones, their effects, and holding off.
+
+
+## pywar.games.cna.land.s11_combat_system
+
+CNA section 11.0: Combat characteristics, CP costs, and strength calculation.
+
+
+## pywar.games.cna.land.s12_barrage
+
+CNA section 12.0: Artillery combat: positions, targets, terrain, facilities, results.
+
+
+## pywar.games.cna.land.s13_retreat_before_assault
+
+CNA section 13.0: Who may decline assault and how the retreat works.
+
+
+## pywar.games.cna.land.s14_anti_armor_combat
+
+CNA section 14.0: Anti-armor fire: participants, restrictions, damage, captured tanks.
+
+
+## pywar.games.cna.land.s15_close_assault
+
+CNA section 15.0: Close assault: participants, combined arms, morale, casualties, probes.
+
+
+## pywar.games.cna.land.s16_patrols_and_reconnaissance
+
+CNA section 16.0: Patrols, dummy formations, and reconnaissance results.
+
+
+## pywar.games.cna.land.s17_morale
+
+CNA section 17.0: Basic morale, its adjustments, training, and voluntary surrender.
+
+
+## pywar.games.cna.land.s18_reserve_status
+
+CNA section 18.0: Which units may sit in reserve and what it changes.
+
+
+## pywar.games.cna.land.s19_organization_and_reorganization
+
+CNA section 19.0: Assignment, attachment, rebuilding, ad hoc formations.
+
+
+## pywar.games.cna.land.s20_reinforcements_and_replacements
+
+CNA section 20.0: Arrivals, replacement points, production, withdrawals.
+
+
+## pywar.games.cna.land.s21_breakdown
+
+CNA section 21.0: Vehicle breakdown: when, how, capture, and towing.
+
+
+## pywar.games.cna.land.s22_repair
+
+CNA section 22.0: Field, facility, and tank repair; the repair tables.
+
+
+## pywar.games.cna.land.s23_engineers
+
+CNA section 23.0: Engineer units and their uses.
+
+
+## pywar.games.cna.land.s24_construction
+
+CNA section 24.0: Minefields, forts, roads, rail, air facilities, dumps.
+
+
+## pywar.games.cna.land.s25_fortifications
+
+CNA section 25.0: Fortification levels and their effects.
+
+
+## pywar.games.cna.land.s26_minefields
+
+CNA section 26.0: Minefield types and their effects.
+
+
+## pywar.games.cna.land.s27_desert_raiders_and_commandos
+
+CNA section 27.0: The LRDG, Sonderkommando, raids, Layforce, the SAS.
+
+
+## pywar.games.cna.land.s28_prisoners
+
+CNA section 28.0: Prisoner care, guards, escapes, and captured equipment.
+
+
+## pywar.games.cna.land.s29_weather
+
+CNA section 29.0: Weather determination and its kinds, with the tables.
+
+
+## pywar.games.cna.land.s30_mediterranean_fleet
+
+CNA section 30.0: Commonwealth warships: bombardment, damage, transport, chariots.
+
+
+## pywar.games.cna.land.s31_rommel
+
+CNA section 31.0: The Rommel counter.
+
+
+## pywar.games.cna.land.s32_abstract_logistics_and_air
+
+CNA section 32.0: The simplified supply, convoy, and air rules for the land-only game.
+
+
+## pywar.games.cna.ledger
+
+The CNA catalog's data types: booklets, parts, cases, and translation status.
+
+- `class Book` — The physical rule booklets SPI shipped.
+- `class Part` — The game's own partition of its sections.
+- `class Status` — How far a rule's translation has gone; a section rolls up to its weakest case.
+- `class Case` — One numbered case of a section and how far its translation has gone.
+- `class Section` — One Major Section: its address, where it lives in the book, and its cases.
+
+## pywar.games.cna.logistics
+
+The CNA logistics sections: one module per Major Section, one function per Case.
+
+
+## pywar.games.cna.logistics.s48_logistics_sequence_of_play
+
+CNA section 48.0: How the logistics game inserts into the game-turn.
+
+
+## pywar.games.cna.logistics.s49_fuel
+
+CNA section 49.0: Fuel consumption, transport, evaporation and spillage.
+
+
+## pywar.games.cna.logistics.s50_ammunition
+
+CNA section 50.0: Ammunition consumption and its rates.
+
+
+## pywar.games.cna.logistics.s51_stores
+
+CNA section 51.0: Stores usage and the effects of shortage.
+
+
+## pywar.games.cna.logistics.s52_water
+
+CNA section 52.0: Wells, pipelines, oases, usage, shortage, the pasta rule, tables.
+
+
+## pywar.games.cna.logistics.s53_trucks_and_transport
+
+CNA section 53.0: First, second, and third line trucks; restrictions; abandonment.
+
+
+## pywar.games.cna.logistics.s54_supply_coordination
+
+CNA section 54.0: Supply dumps, truck characteristics, the railroad, equivalent weights.
+
+
+## pywar.games.cna.logistics.s55_ports_and_supply
+
+CNA section 55.0: Port capacity, blocked harbors, the efficiency chart.
+
+
+## pywar.games.cna.logistics.s56_axis_naval_convoys
+
+CNA section 56.0: Shipping lanes, convoys, coastal shipping, the capacity tables.
+
+
+## pywar.games.cna.logistics.s57_commonwealth_supply_base
+
+CNA section 57.0: The Commonwealth's source of supply.
+
+
+## pywar.games.cna.logistics.s58_abstract_air
+
+CNA section 58.0: The simplified air rules for the land plus logistics game.
+
+
+## pywar.games.cna.scenarios
+
+The CNA scenarios sections: one module per Major Section, one function per Case.
+
+
+## pywar.games.cna.scenarios.s59_scenario_introduction
+
+CNA section 59.0: How scenarios are organized and read; initial strengths and supply.
+
+
+## pywar.games.cna.scenarios.s60_scenario_group_1_the_italians
+
+CNA section 60.0: The first scenario group: forces, abstractions, victory.
+
+
+## pywar.games.cna.scenarios.s61_scenario_group_2_the_desert_fox
+
+CNA section 61.0: The second scenario group.
+
+
+## pywar.games.cna.scenarios.s62_scenario_group_3_operation_crusader
+
+CNA section 62.0: The third scenario group.
+
+
+## pywar.games.cna.scenarios.s63_scenario_group_4_el_alamein
+
+CNA section 63.0: The fourth scenario group.
+
+
+## pywar.games.cna.scenarios.s64_scenario_group_5_the_campaign
+
+CNA section 64.0: The full campaign scenario.
+
+
+## pywar.games.cna.scenarios.s65_in_conclusion
+
+CNA section 65.0: The designers' closing notes and the bibliography.
+
+
+## pywar.games.cna.toggles
+
+The CNA rules toggles: every reading an ambiguous rule ships with, and its default.
+
+- `def default_options` — Return the option set with every toggle at its default reading.
 
 ## pywar.games.wie
 
@@ -195,6 +600,15 @@ The movement contract: allowances, terrain costs, legal destinations.
 The naval contract: convoys, escorts, interception, and port capacity.
 
 - `class NavalSystem` — The naval rules a game pack binds into the engine.
+
+## pywar.rules.options
+
+Rules toggles: the readings an ambiguous rule ships with, behind one switch.
+
+- `class ToggleKind` — Why a rule ships with more than one reading.
+- `class RuleOptionsError` — Raised for an unknown toggle or a choice a toggle does not offer.
+- `class RuleToggle` — One rule with several shipped readings; exactly one of them is the default.
+- `class RuleOptions` — A frozen choice per toggle; the stamp that goes into every save.
 
 ## pywar.rules.victory
 

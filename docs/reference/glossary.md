@@ -22,5 +22,8 @@
 | Trace logistics | WIE/WITE-style supply by path to a source |
 | Overlap policy | The pluggable rule that resolves competing claims on a shared pool |
 | Rule ledger | The map from every rulebook section to a module, a test, and a status |
+| Rulebook address | A rulebook's own section or case number (6.0, 6.27), used verbatim as the rule's id |
+| Rule toggle | One rule with several shipped readings behind a single switch; exactly one reading is the default |
+| Ruleset stamp | Every toggle id with its chosen reading, journaled into a save so replays outlive a ruling |
 | Clean room | Re-implementing mechanics while creating original expression |
 | Symbology pack | A nation's period tactical symbols as a presentation pack |

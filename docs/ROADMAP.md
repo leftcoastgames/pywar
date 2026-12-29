@@ -14,6 +14,8 @@ refs optional.
 
 ## Now
 
+- [x] Scaffold the CNA translation: catalog, toggles, first translated sections (#16)
+
 <!-- The skeleton is cut. The first working session opens the issues under
      Next, links them here, and moves the first one into Now. -->
 
