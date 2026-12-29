@@ -11,6 +11,9 @@ nav:
   - Instructions: instructions.md
   - Architecture: reference/architecture.md
   - Rule ledger: reference/rule-ledger.md
+  - CNA ledger: reference/cna-rule-ledger.md
+  - CNA ambiguities: reference/cna-ambiguity-register.md
+  - CNA addenda: reference/cna-addenda.md
   - Sources: reference/rules-source-manifest.md
   - Clean room: reference/clean-room-policy.md
   - Symbology: reference/symbology-research.md
