@@ -7,5 +7,5 @@ from __future__ import annotations
 from pywar.kernel.clock import GameClock
 from pywar.kernel.journal import Journal
 
-__version__ = "0.0.1"
+__version__ = "0.0.2"
 __all__ = ["GameClock", "Journal", "__version__"]
