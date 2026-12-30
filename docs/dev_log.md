@@ -75,3 +75,28 @@ Append-only. Dated entries: what changed and why — evidence, not law.
   is still owed.
 - Not done: the chart data (6.3, 7.2) awaits transcription; the WIE ledger
   stays hand-written; BGG, CSW, Reddit and archive.org need a manual pass.
+
+## 2026-12-30 — v0.0.2 ships the CNA scaffold; the roadmap is ruled
+
+- PR #17 landed the CNA translation scaffold (seven commits applied with
+  `git am`, authored as Corey with the Z CLI co-author trailer): the
+  catalog (65 sections, 342 cases), the rules-toggle system, sections
+  5.0, 6.0, and 7.0 translated, the generated CNA ledger checked in the
+  gate, and the research docs. Closed #16; all six hosted checks green.
+- PR #18 bumped the manifest and `__version__`; `release.sh` cut `v0.0.2`
+  on `main` and `release.yml` published to PyPI by trusted publishing.
+  Both distributions are attached to the GitHub Release; PyPI serves 0.0.2.
+- The roadmap session ruled the version ladder: 0.1.0 is the first
+  human-playable build (Scenario Group 1, CLI hotseat, the land game at
+  the scenario's abstraction level); 0.2.0 is configurable seats, rules
+  frozen (web, the LLM door, the internal bot, async play, role-based
+  access; seats generalize to side × function × org subtree with
+  authority rolling up to the nearest seated ancestor); 1.0.0 is CNA
+  complete with polished interfaces. Between 0.2.0 and 1.0.0 the work is
+  content and polish; after 1.0.0 come the other theaters.
+- Both epics filed with children: the 0.1.0 epic (#34) and the 0.2.0 epic
+  (#38); the state model (#19) is the wave issue. ROADMAP.md rewritten to
+  the ladder.
+- Fleet notes: the gitea mirror-sync poke was unreachable from the
+  workstation during both merges (the 10-minute pull caught up); the z.ai
+  handoff folder stays machine-local through `.git/info/exclude`.
